@@ -1,0 +1,17 @@
+chardet
+matplotlib
+moviepy
+numpy
+openai
+opencv-python
+open_clip_torch
+pandas
+Pillow
+python-dotenv
+pytorch-lightning
+scikit-learn
+scenedetect
+torch
+torchvision
+tqdm
+transformers
